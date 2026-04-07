@@ -2,7 +2,7 @@
 Scrolling beat'em up game in C (SDL2) with custom memory management - PG academic project.
 # 👊 Beat'em Up Project - C++ & SDL2
 
-![Gameplay Demo](https://github.com/user-attachments/assets/6fb5912a-0db1-4410-80c8-d04f213fd005")
+![Gameplay Demo](https://github.com/user-attachments/assets/6fb5912a-0db1-4410-80c8-d04f213fd005)
 
 ## 📌 About The Project
 This is a single-player scrolling beat'em up game developed as an academic project during my 1st semester of Data Engineering at Gdańsk University of Technology]. The goal of the game is to traverse stages and defeat enemies using various actions and combos. 
